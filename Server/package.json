@@ -1,0 +1,37 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  
+  "homepage": "https://github.com/Henry1856/MERN-jwt-authetication#readme",
+  "bugs": {
+    "url": "https://github.com/Henry1856/MERN-jwt-authetication/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Henry1856/MERN-jwt-authetication.git"
+  },
+  "license": "ISC",
+  "author": "Henry Eguavoen",
+  "type": "module",
+  "main": "server.js",
+  
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.4.1",
+    "nodemailer": "^8.0.5"
+  }
+}
